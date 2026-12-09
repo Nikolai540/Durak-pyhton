@@ -20,10 +20,11 @@ class Rank(IntEnum):
     KING = 13
     ACE = 14
 
+
+@dataclass(frozen=True)
 class Card:
     suit: Suit
     rank: Rank
 
-    @dataclass(frozen=True)
     def __str__(self) -> str:
         return f"{self.rank.name.title()} of {self.suit.value.title()}"
