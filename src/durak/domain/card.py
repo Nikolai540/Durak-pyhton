@@ -8,8 +8,8 @@ class Suit(str, Enum):
     SPADES = "spades"
     CLUBS = "clubs"
 
-class Rank(IntEnum):
 
+class Rank(IntEnum):
     SIX = 6
     SEVEN = 7
     EIGHT = 8
