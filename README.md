@@ -4,7 +4,7 @@ Eine agile Singleplayer-Webanwendung für das klassische russische Kartenspiel *
 
 ## Produktvision & MVP-Scope
 Ziel des Projekts ist eine voll funktionsfähige Web-Oberfläche, in der ein Spieler gegen einen regelbasierten Python-Bot antritt.
-* **Kern-Features (MVP):** 36-Karten-Deck, Trumpf-Mechanik, Angriffs- und Nachlegeregeln (*Podkidnoy*), Bot-Gegner, Runden- und Spielende-Erkennung (*Durak*).
+* **Kern-Features (MVP):** 36-Karten-Deck, Trumpf-Mechanik, Angriffs- und Nachlegeregeln, Bot-Gegner, Runden- und Spielende-Erkennung.
 * **Optional (Post-MVP):** Multiplayer-Unterstützung über WebSockets, Schwierigkeitsgrade für den Bot.
 
 ## Tech-Stack
